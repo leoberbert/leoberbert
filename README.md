@@ -8,7 +8,7 @@
   </p>
 
   <p>
-    <a href="https://leoberbert.github.io" target="_blank" rel="noreferrer"><b>🌐 leoberbert.github.io</b></a>
+    <a href="https://leoberbert.dev" target="_blank" rel="noreferrer"><b>🌐 leoberbert.dev</b></a>
   </p>
 
   <img src="https://komarev.com/ghpvc/?username=leoberbert&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views counter" />
@@ -69,8 +69,8 @@ I’m passionate about open source, clean architecture, and building tools that 
 ## 🤝 Let’s connect
 
 <div align="center">
-  <a href="https://leoberbert.github.io" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Portfolio-leoberbert.github.io-2563eb?style=for-the-badge&logo=githubpages&logoColor=white" />
+  <a href="https://leoberbert.dev" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Portfolio-leoberbert.dev-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/leoberbert" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
